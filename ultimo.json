@@ -1,5 +1,93 @@
 {
   "versao": 3,
-  "abertura": null,
-  "fechamento": null
+  "abertura": {
+    "modo": "abertura",
+    "data": "2026-12-02",
+    "data_br": "02/12/2026",
+    "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "painel": {
+      "temas": "fala de Trabuco, PIB do terceiro trimestre e emprego nos EUA",
+      "mercado": [
+        {
+          "rotulo": "Ibovespa",
+          "valor": "174.631 pts",
+          "variacao": "-2,08%",
+          "sinal": -1,
+          "tipo": "bolsa"
+        },
+        {
+          "rotulo": "Dólar",
+          "valor": "R$ 5,585",
+          "variacao": "+0,30%",
+          "sinal": 1,
+          "tipo": "cambio"
+        },
+        {
+          "rotulo": "PTAX de 01/12",
+          "valor": "R$ 5,5686",
+          "variacao": null,
+          "sinal": 0,
+          "tipo": "referencia"
+        },
+        {
+          "rotulo": "Dow Jones",
+          "valor": "50.935,33 pts",
+          "variacao": "+0,22%",
+          "sinal": 1,
+          "tipo": "bolsa"
+        },
+        {
+          "rotulo": "S&P 500",
+          "valor": "7.404,20 pts",
+          "variacao": "+0,81%",
+          "sinal": 1,
+          "tipo": "bolsa"
+        },
+        {
+          "rotulo": "Nasdaq",
+          "valor": "24.800,05 pts",
+          "variacao": "+1,31%",
+          "sinal": 1,
+          "tipo": "bolsa"
+        }
+      ],
+      "juros": [
+        {
+          "rotulo": "Selic meta",
+          "valor": "13,75%",
+          "nota": "ao ano"
+        },
+        {
+          "rotulo": "IPCA em 12 meses",
+          "valor": "4,63%",
+          "nota": "até outubro"
+        },
+        {
+          "rotulo": "IPCA 2026",
+          "valor": "5,17%",
+          "nota": "Focus de 27/11"
+        },
+        {
+          "rotulo": "Selic fim de 2027",
+          "valor": "13,00%",
+          "nota": "Focus de 27/11"
+        }
+      ],
+      "agenda": [
+        {
+          "rotulo": "Brasil",
+          "texto": "9h, PIB do terceiro trimestre (IBGE)."
+        },
+        {
+          "rotulo": "Exterior",
+          "texto": "7h, Zona do euro: taxa de desemprego de outubro; 10h15, EUA: emprego no setor privado em novembro (ADP)."
+        }
+      ],
+      "rascunho": false
+    },
+    "mensagem": "*Abertura do mercado (02/12): fala de Trabuco, PIB do terceiro trimestre e emprego nos EUA*\n\n🌍 *Exterior*\n- Na terça-feira, Wall Street fechou em alta: Dow Jones +0,22%, S&P 500 +0,81% e Nasdaq +1,31%, com a recuperação das ações de tecnologia ligadas à inteligência artificial, depois das perdas de outubro e novembro.\n- Nos EUA, a abertura de vagas de emprego veio acima do esperado e reforçou as apostas de alta de juros pelo Fed em dezembro.\n- O petróleo subiu com força após relatos de petroleiros atingidos por minas no Estreito de Ormuz e de ataques à infraestrutura de energia da Arábia Saudita.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 2,08% na terça-feira, aos 174.631 pontos, após o primeiro discurso de Luiz Carlos Trabuco como futuro ministro da Fazenda, sem medidas fiscais concretas, e a realização de lucros.\n- O dólar subiu 0,30% na terça-feira, a R$ 5,585, em meio a uma valorização global da moeda americana, com dados de emprego nos EUA acima do esperado, e a falta de detalhes fiscais no discurso de Trabuco.\n- A PTAX de 01/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,5686.\n- Os juros futuros subiram e interromperam uma sequência de seis quedas, com a alta dos rendimentos dos títulos do Tesouro americano.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (27/11), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de outubro foi de +0,14%, com 4,63% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,17%.\n\n📌 *Agenda do dia*\n- Brasil, 9h: PIB do terceiro trimestre (IBGE). Expectativa: queda entre 0,07% e 0,3% ante o segundo trimestre (projeções de bancos e consultorias citadas pelo InfoMoney e pela Exame).\n- Exterior, 7h: Zona do euro: taxa de desemprego de outubro.\n- Exterior, 10h15: EUA: emprego no setor privado em novembro (ADP). Expectativa: entre 75 mil e 80 mil vagas (economistas ouvidos pela Dow Jones, citados pelo InfoMoney, e calendário do Investing.com).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-02T12:07:00.188Z"
+  },
+  "fechamento": null,
+  "atualizado_em": "2026-12-02T12:07:00.188Z"
 }
