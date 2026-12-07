@@ -2,52 +2,52 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-04",
-    "data_br": "04/12/2026",
+    "data": "2026-12-07",
+    "data_br": "07/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "payroll nos EUA, tensão fiscal e dúvidas sobre a OpenAI",
+      "temas": "PEC do ajuste fiscal, Superquarta de Copom e Fed e Boletim Focus",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "170.703 pts",
-          "variacao": "-1,11%",
+          "valor": "170.285 pts",
+          "variacao": "-0,24%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,678",
-          "variacao": "+1,65%",
+          "valor": "R$ 5,705",
+          "variacao": "+0,48%",
           "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 03/12",
-          "valor": "R$ 5,6065",
+          "rotulo": "PTAX de 04/12",
+          "valor": "R$ 5,6934",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "51.156,87 pts",
-          "variacao": "-0,20%",
+          "valor": "50.760,79 pts",
+          "variacao": "-0,77%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.405,98 pts",
-          "variacao": "+0,06%",
-          "sinal": 1,
+          "valor": "7.297,07 pts",
+          "variacao": "-1,47%",
+          "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "24.773,02 pts",
-          "variacao": "+0,34%",
-          "sinal": 1,
+          "valor": "24.186,78 pts",
+          "variacao": "-2,37%",
+          "sinal": -1,
           "tipo": "bolsa"
         }
       ],
@@ -76,22 +76,22 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "15h, Balança comercial de novembro (Ministério do Desenvolvimento, Indústria, Comércio e Serviços)."
+          "texto": "8h, IGP-DI de novembro (FGV); 8h25, Boletim Focus (Banco Central), o último antes da decisão do Copom; 15h, Balança comercial semanal (Secex)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "10h30, EUA: relatório de emprego (payroll) de novembro; 12h, EUA: confiança do consumidor da Universidade de Michigan (dezembro)."
+          "texto": "7h, PIB da Zona do Euro no terceiro trimestre."
         },
         {
           "rotulo": "No radar",
-          "texto": "Governo finaliza o novo pacote de ajuste fiscal, discutido na quinta-feira com os presidentes da Câmara e do Senado."
+          "texto": "Apresentação da PEC da segunda etapa do ajuste fiscal, com tramitação pelo Senado."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (04/12): payroll nos EUA, tensão fiscal e dúvidas sobre a OpenAI*\n\n🌍 *Exterior*\n- Na quinta-feira, Wall Street fechou sem direção única: Dow Jones -0,20%, S&P 500 +0,06% e Nasdaq +0,34%.\n- Os índices futuros de Nova York e as bolsas da Ásia recuam nesta manhã, após reportagem do Wall Street Journal dizer que a OpenAI está abaixo da meta interna de receita, o que reacendeu dúvidas sobre os ganhos com inteligência artificial.\n- Na quinta-feira, as ações da Nvidia recuaram após o depoimento do presidente da empresa, Jensen Huang, no Senado americano sobre o desvio de chips para a China. O bitcoin caiu ao menor nível em dois anos.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 1,11% na quinta-feira, aos 170.703 pontos, em meio a incertezas sobre as medidas de ajuste fiscal do governo, na terceira sessão seguida de perdas. Na semana, acumula queda de 3,32%.\n- O dólar subiu 1,65% na quinta-feira, a R$ 5,678, em meio a dúvidas sobre o alcance do novo ajuste fiscal, depois de notícias de que Lula recuou de limitar o crescimento dos gastos com saúde e educação. Na semana, acumula alta de 2,97%.\n- A PTAX de 03/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6065.\n- A Secom negou que Lula tenha recuado e disse que o presidente nunca cogitou submeter os gastos com saúde e educação ao teto do arcabouço fiscal. O novo pacote de ajuste ainda não foi apresentado.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (27/11), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de outubro foi de +0,14%, com 4,63% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,17%.\n\n📌 *Agenda do dia*\n- Brasil, 15h: Balança comercial de novembro (Ministério do Desenvolvimento, Indústria, Comércio e Serviços).\n- Exterior, 10h30: EUA: relatório de emprego (payroll) de novembro. Expectativa: criação de 92 mil vagas, com desemprego de 4,1% (calendário do Investing.com).\n- Exterior, 12h: EUA: confiança do consumidor da Universidade de Michigan (dezembro).\n- No radar: Governo finaliza o novo pacote de ajuste fiscal, discutido na quinta-feira com os presidentes da Câmara e do Senado.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-04T09:18:57.279Z"
+    "mensagem": "*Abertura do mercado (07/12): PEC do ajuste fiscal, Superquarta de Copom e Fed e Boletim Focus*\n\n🌍 *Exterior*\n- Na sexta-feira, Wall Street fechou em queda: Dow Jones -0,77%, S&P 500 -1,47% e Nasdaq -2,37%.\n- O Fed decide os juros na quarta-feira (9). A maioria dos investidores aposta em alta de 0,25 ponto percentual, para a faixa de 4,00% a 4,25% ao ano, segundo a ferramenta FedWatch do CME.\n- O relatório de emprego dos EUA (payroll) mostrou fechamento de 6 mil vagas em novembro, contra expectativa de criação de 92 mil, o que reduziu apostas em novas altas de juros nos próximos meses.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,24% na sexta-feira, aos 170.285 pontos, em meio a incertezas sobre a segunda etapa do ajuste fiscal do governo. Na semana, acumulou queda de 3,56%.\n- O dólar subiu 0,48% na sexta-feira, a R$ 5,705, com a cautela do mercado à espera das novas medidas fiscais do governo. Na semana, acumulou alta de 3,46%. A PTAX de 04/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6934.\n- O governo deve apresentar nesta segunda-feira a PEC com a segunda etapa do ajuste fiscal, com tramitação começando pelo Senado. A meta é aprovar o texto antes da votação final do Orçamento de 2027, prevista para 17 de dezembro.\n- O Copom anuncia a decisão sobre a Selic na quarta-feira (9), no mesmo dia do Fed, na última reunião do ano.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (27/11), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de outubro foi de +0,14%, com 4,63% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,17%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: IGP-DI de novembro (FGV).\n- Brasil, 8h25: Boletim Focus (Banco Central), o último antes da decisão do Copom.\n- Brasil, 15h: Balança comercial semanal (Secex).\n- Exterior, 7h: PIB da Zona do Euro no terceiro trimestre.\n- No radar: Apresentação da PEC da segunda etapa do ajuste fiscal, com tramitação pelo Senado.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-07T09:19:34.674Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-04T09:18:57.279Z"
+  "atualizado_em": "2026-12-07T09:19:34.674Z"
 }
