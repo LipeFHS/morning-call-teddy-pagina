@@ -2,52 +2,52 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-08",
-    "data_br": "08/12/2026",
+    "data": "2026-12-09",
+    "data_br": "09/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "pacote fiscal, Super Quarta de juros e tecnologia em Wall Street",
+      "temas": "Super Quarta de juros, pacote fiscal na Câmara e Fed deve subir juros",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "168.867 pts",
-          "variacao": "-0,83%",
+          "valor": "167.726 pts",
+          "variacao": "-0,68%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,693",
-          "variacao": "-0,22%",
-          "sinal": -1,
+          "valor": "R$ 5,724",
+          "variacao": "+0,54%",
+          "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 07/12",
-          "valor": "R$ 5,6706",
+          "rotulo": "PTAX de 08/12",
+          "valor": "R$ 5,7726",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "50.420,61 pts",
-          "variacao": "-0,67%",
-          "sinal": -1,
+          "valor": "50.738,80 pts",
+          "variacao": "+0,63%",
+          "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.222,54 pts",
-          "variacao": "-1,02%",
-          "sinal": -1,
+          "valor": "7.257,08 pts",
+          "variacao": "+0,48%",
+          "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "23.826,04 pts",
-          "variacao": "-1,49%",
-          "sinal": -1,
+          "valor": "24.026,11 pts",
+          "variacao": "+0,84%",
+          "sinal": 1,
           "tipo": "bolsa"
         }
       ],
@@ -76,22 +76,22 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "9h, Pesquisa Mensal de Comércio de outubro (IBGE)."
+          "texto": "18h30, Decisão do Copom sobre a Selic, com a bolsa já fechada."
         },
         {
           "rotulo": "Exterior",
-          "texto": "10h30, Balança comercial dos Estados Unidos de outubro (BEA)."
+          "texto": "16h, Decisão de juros do Federal Reserve, seguida de entrevista de Kevin Warsh."
         },
         {
           "rotulo": "No radar",
-          "texto": "Copom e Federal Reserve anunciam as decisões de juros na quarta-feira (9)."
+          "texto": "Votação no plenário da Câmara do projeto do pacote fiscal (PL 6155/2026), que taxa big techs e eleva a CSLL dos bancos."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (08/12): pacote fiscal, Super Quarta de juros e tecnologia em Wall Street*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em queda: Dow Jones -0,67%, S&P 500 -1,02% e Nasdaq -1,49%, após o fim das negociações de fusão entre Tesla e SpaceX, em um dia de pressão sobre ações ligadas à inteligência artificial.\n- O Federal Reserve anuncia na quarta-feira (9) a última decisão de juros do ano. A expectativa é de alta de 0,25 ponto percentual, segundo dados da LSEG citados pela Reuters.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,83% na segunda-feira, aos 168.867 pontos, após o anúncio da nova etapa do ajuste fiscal, com queda das ações de bancos diante da proposta de alta da CSLL do setor.\n- O dólar caiu 0,22% na segunda-feira, a R$ 5,693. A PTAX de 07/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6706.\n- O governo apresentou a nova etapa do ajuste fiscal, com limite ao crescimento das despesas quando a dívida sobe e alta da CSLL dos bancos de 20% para 25%. Analistas temem que as medidas sejam desidratadas no Congresso.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (04/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de outubro foi de +0,14%, com 4,63% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,18%.\n\n📌 *Agenda do dia*\n- Brasil, 9h: Pesquisa Mensal de Comércio de outubro (IBGE).\n- Exterior, 10h30: Balança comercial dos Estados Unidos de outubro (BEA).\n- No radar: Copom e Federal Reserve anunciam as decisões de juros na quarta-feira (9).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-08T09:19:26.613Z"
+    "mensagem": "*Abertura do mercado (09/12): Super Quarta de juros, pacote fiscal na Câmara e Fed deve subir juros*\n\n🌍 *Exterior*\n- Na terça-feira, Wall Street fechou em alta: Dow Jones +0,63%, S&P 500 +0,48% e Nasdaq +0,84%, com a volta das compras em ações de tecnologia depois de quedas recentes, enquanto investidores aguardam a decisão do Fed.\n- O Federal Reserve anuncia nesta quarta-feira a última decisão de juros do ano. A ferramenta FedWatch, da CME, indica alta de 0,25 ponto percentual, e o foco também está nas projeções de juros para 2027.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,68% na terça-feira, aos 167.726 pontos, em meio a a cautela com o pacote fiscal e a espera pelas decisões de juros no Brasil e nos Estados Unidos.\n- O dólar subiu 0,54% na terça-feira, a R$ 5,724, com a reação do mercado ao pacote fiscal, diante de dúvidas sobre a aprovação das medidas no Congresso. A PTAX de 08/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7726.\n- A Câmara aprovou na terça-feira (8), por 318 votos a 153, a urgência do projeto do pacote fiscal que cria a Cide de 5% sobre big techs e eleva a CSLL dos bancos de 20% para 25%. A votação em plenário está prevista para hoje.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (04/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de outubro foi de +0,14%, com 4,63% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,18%.\n\n📌 *Agenda do dia*\n- Brasil, 18h30: Decisão do Copom sobre a Selic, com a bolsa já fechada. Expectativa: manutenção da taxa (expectativa de mercado citada pelo InfoMoney e pela Agência Brasil).\n- Exterior, 16h: Decisão de juros do Federal Reserve, seguida de entrevista de Kevin Warsh. Expectativa: alta de 0,25 ponto percentual (ferramenta FedWatch, da CME, citada pela Reuters).\n- No radar: Votação no plenário da Câmara do projeto do pacote fiscal (PL 6155/2026), que taxa big techs e eleva a CSLL dos bancos.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-09T09:19:31.994Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-08T09:19:26.613Z"
+  "atualizado_em": "2026-12-09T09:19:31.994Z"
 }
