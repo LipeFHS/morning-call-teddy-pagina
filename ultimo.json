@@ -2,61 +2,56 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-14",
-    "data_br": "14/12/2026",
+    "data": "2026-12-15",
+    "data_br": "15/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "pacote fiscal aprovado, cúpula do G20 e Boletim Focus",
+      "temas": "ata do Copom, inflação ao produtor nos EUA e pressão da Vale",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "165.174 pts",
-          "variacao": "-0,24%",
+          "valor": "163.550 pts",
+          "variacao": "-0,98%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,749",
-          "variacao": "-0,52%",
-          "sinal": -1,
+          "valor": "R$ 5,773",
+          "variacao": "+0,41%",
+          "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 11/12",
-          "valor": "R$ 5,7407",
+          "rotulo": "PTAX de 14/12",
+          "valor": "R$ 5,7686",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "48.993,88 pts",
-          "variacao": "-0,31%",
+          "valor": "48.499,55 pts",
+          "variacao": "-1,01%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.066,17 pts",
-          "variacao": "+0,28%",
-          "sinal": 1,
+          "valor": "6.984,58 pts",
+          "variacao": "-1,15%",
+          "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "23.587,96 pts",
-          "variacao": "+1,09%",
-          "sinal": 1,
+          "valor": "23.308,75 pts",
+          "variacao": "-1,18%",
+          "sinal": -1,
           "tipo": "bolsa"
         }
       ],
       "juros": [
-        {
-          "rotulo": "Selic meta",
-          "valor": "13,75%",
-          "nota": "ao ano"
-        },
         {
           "rotulo": "IPCA em 12 meses",
           "valor": "4,82%",
@@ -76,18 +71,18 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "8h25, Boletim Focus (Banco Central); 10h, Pesquisa Firmus (Banco Central); 15h, Balança comercial semanal."
+          "texto": "8h, Ata da última reunião do Copom (Banco Central); 8h, IGP-10 de dezembro (FGV)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "Primeiro dia da cúpula de líderes do G20 em Miami; Balanço da Oracle, depois do fechamento em Nova York."
+          "texto": "7h, Produção industrial de outubro na zona do euro; 10h30, Índice de preços ao produtor (PPI) de novembro nos EUA."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (14/12): pacote fiscal aprovado, cúpula do G20 e Boletim Focus*\n\n🌍 *Exterior*\n- Na sexta-feira, Wall Street fechou sem direção única: Dow Jones -0,31%, S&P 500 +0,28% e Nasdaq +1,09%, com a recuperação das ações de tecnologia e a queda do petróleo, que aumentou o apetite por risco.\n- A cúpula de líderes do G20 começa hoje em Miami e vai até terça-feira. Segundo a Casa Branca, Trump e Xi Jinping devem discutir a prorrogação da trégua comercial entre EUA e China, que vence em 10 de janeiro.\n- Nesta manhã, os índices futuros de Nova York operam em alta e as bolsas da Ásia fecharam em maioria positiva, segundo o InfoMoney.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,24% na sexta-feira, aos 165.174 pontos, após o recuo das ações da Petrobras, que acompanharam a forte queda do petróleo no exterior. Na semana, acumulou queda de 3,00%.\n- O dólar caiu 0,52% na sexta-feira, a R$ 5,749, com o enfraquecimento da moeda americana no exterior e o recuo dos rendimentos dos títulos do Tesouro dos EUA.\n- A PTAX de 11/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7407.\n- O Congresso concluiu na sexta-feira a votação do pacote fiscal: a PEC que limita o crescimento das despesas públicas foi promulgada e o projeto que amplia a arrecadação federal seguiu para sanção.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil, 8h25: Boletim Focus (Banco Central).\n- Brasil, 10h: Pesquisa Firmus (Banco Central).\n- Brasil, 15h: Balança comercial semanal.\n- Exterior: Primeiro dia da cúpula de líderes do G20 em Miami.\n- Exterior: Balanço da Oracle, depois do fechamento em Nova York.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-14T15:37:12.001Z"
+    "mensagem": "*Abertura do mercado (15/12): ata do Copom, inflação ao produtor nos EUA e pressão da Vale*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em queda: Dow Jones -1,01%, S&P 500 -1,15% e Nasdaq -1,18%.\n- A Oracle divulgou balanço após o fechamento de segunda-feira com receita acima do esperado por analistas, mas com forte queima de caixa pela antecipação de gastos com data centers de IA.\n- Investidores aguardam as decisões de juros do Banco Central Europeu e do Banco da Inglaterra, previstas para quinta-feira (17).\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,98% na segunda-feira, aos 163.550 pontos, com a queda das ações da Vale, que acompanharam o recuo do minério de ferro na China.\n- O dólar subiu 0,41% na segunda-feira, a R$ 5,773, com a valorização global da moeda americana. A PTAX de 14/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7686.\n- Investidores seguem com dúvidas sobre o efeito do pacote fiscal aprovado na semana passada na estabilização da dívida pública.\n\n💳 *Juros e crédito*\n- O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: Ata da última reunião do Copom (Banco Central).\n- Brasil, 8h: IGP-10 de dezembro (FGV).\n- Exterior, 7h: Produção industrial de outubro na zona do euro.\n- Exterior, 10h30: Índice de preços ao produtor (PPI) de novembro nos EUA.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-15T09:18:46.754Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-14T15:37:12.001Z"
+  "atualizado_em": "2026-12-15T09:18:46.754Z"
 }
