@@ -2,52 +2,52 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-16",
-    "data_br": "16/12/2026",
+    "data": "2026-12-17",
+    "data_br": "17/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "ata do Copom, inflação ao produtor nos EUA e Orçamento de 2027",
+      "temas": "Relatório de Política Monetária, juros na Europa e Orçamento de 2027",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "163.550 pts",
-          "variacao": "-0,98%",
-          "sinal": -1,
+          "valor": "163.610 pts",
+          "variacao": "+0,70%",
+          "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,772",
-          "variacao": "-0,01%",
-          "sinal": -1,
+          "valor": "R$ 5,777",
+          "variacao": "+0,08%",
+          "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 15/12",
-          "valor": "R$ 5,7868",
+          "rotulo": "PTAX de 16/12",
+          "valor": "R$ 5,7691",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "48.499,55 pts",
-          "variacao": "-1,01%",
-          "sinal": -1,
+          "valor": "47.916,42 pts",
+          "variacao": "+0,43%",
+          "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "6.984,58 pts",
-          "variacao": "-1,15%",
-          "sinal": -1,
+          "valor": "6.974,08 pts",
+          "variacao": "+1,17%",
+          "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "23.308,75 pts",
-          "variacao": "-1,18%",
-          "sinal": -1,
+          "valor": "23.448,50 pts",
+          "variacao": "+1,48%",
+          "sinal": 1,
           "tipo": "bolsa"
         }
       ],
@@ -76,22 +76,18 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "8h30, Café da manhã do ministro da Fazenda, Dario Durigan, com jornalistas, em Brasília; 14h30, Fluxo cambial semanal (Banco Central)."
+          "texto": "Relatório de Política Monetária do quarto trimestre (Banco Central)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "10h30, Vendas no varejo de novembro nos Estados Unidos; 11h15, Produção industrial de novembro nos Estados Unidos."
-        },
-        {
-          "rotulo": "No radar",
-          "texto": "Comissão Mista de Orçamento vota o relatório final do Orçamento de 2027, que deve incorporar o pacote de ajuste fiscal."
+          "texto": "7h, Inflação ao consumidor da zona do euro, leitura final de novembro; Decisão de juros do Banco da Inglaterra."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (16/12): ata do Copom, inflação ao produtor nos EUA e Orçamento de 2027*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em queda: Dow Jones -1,01%, S&P 500 -1,15% e Nasdaq -1,18%.\n- Nos Estados Unidos, o índice de preços ao produtor de novembro, divulgado na terça-feira, recuou 0,1% no mês, mas o núcleo subiu 0,4%, segundo o BLS.\n\n🇧🇷 *Brasil*\n- O Ibovespa caiu 0,98% na segunda-feira, aos 163.550 pontos.\n- O dólar ficou praticamente estável (-0,01%) na terça-feira, a R$ 5,772. A PTAX de 15/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7868.\n- A ata do Copom, divulgada na terça-feira, apontou desaceleração mais forte da atividade e expectativas de inflação desancoradas e defendeu juros altos por mais tempo, sem indicar quando os cortes podem voltar.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil, 8h30: Café da manhã do ministro da Fazenda, Dario Durigan, com jornalistas, em Brasília.\n- Brasil, 14h30: Fluxo cambial semanal (Banco Central).\n- Exterior, 10h30: Vendas no varejo de novembro nos Estados Unidos. Expectativa: estabilidade em relação a outubro (projeção do calendário do Investing.com).\n- Exterior, 11h15: Produção industrial de novembro nos Estados Unidos.\n- No radar: Comissão Mista de Orçamento vota o relatório final do Orçamento de 2027, que deve incorporar o pacote de ajuste fiscal.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-16T09:19:30.780Z"
+    "mensagem": "*Abertura do mercado (17/12): Relatório de Política Monetária, juros na Europa e Orçamento de 2027*\n\n🌍 *Exterior*\n- Na quarta-feira, Wall Street fechou em alta: Dow Jones +0,43%, S&P 500 +1,17% e Nasdaq +1,48%, com a recuperação das ações de tecnologia e de semicondutores.\n- O petróleo subiu na quarta-feira em meio a tensões no Oriente Médio e a uma queda inesperada dos estoques nos Estados Unidos.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,70% na quarta-feira, aos 163.610 pontos, com o avanço das ações de bancos e a melhora das bolsas no exterior.\n- O dólar ficou praticamente estável (+0,08%) na quarta-feira, a R$ 5,777. A PTAX de 16/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7691.\n- Foi sancionada sem vetos a lei que eleva a CSLL dos bancos de 20% para 25% e cria a Cide-Digital, de 5%, sobre grandes plataformas de tecnologia, com cobrança a partir de 2027.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil: Relatório de Política Monetária do quarto trimestre (Banco Central).\n- Exterior, 7h: Inflação ao consumidor da zona do euro, leitura final de novembro. Expectativa: 3,7% em 12 meses (projeção citada pelo Investing.com e pelo InfoMoney).\n- Exterior: Decisão de juros do Banco da Inglaterra.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-17T09:19:53.065Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-16T09:19:30.780Z"
+  "atualizado_em": "2026-12-17T09:19:53.065Z"
 }
