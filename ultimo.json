@@ -2,51 +2,51 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-17",
-    "data_br": "17/12/2026",
+    "data": "2026-12-18",
+    "data_br": "18/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "Relatório de Política Monetária, juros na Europa e Orçamento de 2027",
+      "temas": "juros no Japão, Orçamento de 2027 aprovado e tecnologia puxa Wall Street",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "163.610 pts",
-          "variacao": "+0,70%",
+          "valor": "165.026 pts",
+          "variacao": "+0,87%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,777",
-          "variacao": "+0,08%",
-          "sinal": 1,
+          "valor": "R$ 5,674",
+          "variacao": "-1,77%",
+          "sinal": -1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 16/12",
-          "valor": "R$ 5,7691",
+          "rotulo": "PTAX de 17/12",
+          "valor": "R$ 5,7256",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "47.916,42 pts",
-          "variacao": "+0,43%",
+          "valor": "48.973,79 pts",
+          "variacao": "+2,21%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "6.974,08 pts",
-          "variacao": "+1,17%",
+          "valor": "7.196,60 pts",
+          "variacao": "+3,19%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "23.448,50 pts",
-          "variacao": "+1,48%",
+          "valor": "24.420,18 pts",
+          "variacao": "+4,14%",
           "sinal": 1,
           "tipo": "bolsa"
         }
@@ -76,18 +76,18 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "Relatório de Política Monetária do quarto trimestre (Banco Central)."
+          "texto": "8h30, Contas externas de novembro (Banco Central)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "7h, Inflação ao consumidor da zona do euro, leitura final de novembro; Decisão de juros do Banco da Inglaterra."
+          "texto": "12h, Confiança do consumidor de dezembro, da Universidade de Michigan (EUA)."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (17/12): Relatório de Política Monetária, juros na Europa e Orçamento de 2027*\n\n🌍 *Exterior*\n- Na quarta-feira, Wall Street fechou em alta: Dow Jones +0,43%, S&P 500 +1,17% e Nasdaq +1,48%, com a recuperação das ações de tecnologia e de semicondutores.\n- O petróleo subiu na quarta-feira em meio a tensões no Oriente Médio e a uma queda inesperada dos estoques nos Estados Unidos.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,70% na quarta-feira, aos 163.610 pontos, com o avanço das ações de bancos e a melhora das bolsas no exterior.\n- O dólar ficou praticamente estável (+0,08%) na quarta-feira, a R$ 5,777. A PTAX de 16/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7691.\n- Foi sancionada sem vetos a lei que eleva a CSLL dos bancos de 20% para 25% e cria a Cide-Digital, de 5%, sobre grandes plataformas de tecnologia, com cobrança a partir de 2027.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil: Relatório de Política Monetária do quarto trimestre (Banco Central).\n- Exterior, 7h: Inflação ao consumidor da zona do euro, leitura final de novembro. Expectativa: 3,7% em 12 meses (projeção citada pelo Investing.com e pelo InfoMoney).\n- Exterior: Decisão de juros do Banco da Inglaterra.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-17T09:19:53.065Z"
+    "mensagem": "*Abertura do mercado (18/12): juros no Japão, Orçamento de 2027 aprovado e tecnologia puxa Wall Street*\n\n🌍 *Exterior*\n- Na quinta-feira, Wall Street fechou em alta: Dow Jones +2,21%, S&P 500 +3,19% e Nasdaq +4,14%, com a recuperação das ações de tecnologia, em especial as de fabricantes de chips, após semanas de vendas.\n- Na quinta, o Banco Central Europeu elevou os juros em 0,25 ponto percentual, para 2,75% ao ano, e o Banco da Inglaterra manteve a taxa em 4%.\n- O petróleo Brent subiu mais de 4% na quinta, após novos ataques a petroleiros no Oriente Médio, o que ajudou as ações de petroleiras.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,87% na quinta-feira, aos 165.026 pontos, com o avanço de Petrobras e dos grandes bancos, em meio à alta do petróleo e ao bom humor no exterior.\n- O dólar caiu 1,77% na quinta-feira, a R$ 5,674, com o enfraquecimento da moeda americana no exterior. A PTAX de 17/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,7256.\n- O Congresso aprovou na noite de quinta o Orçamento de 2027, com despesas de R$ 7,5 trilhões. O texto segue para sanção presidencial.\n- O Relatório de Política Monetária do Banco Central, divulgado na quinta, reduziu a projeção de crescimento do PIB de 2027 de 1,4% para 0,7%.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (11/12), projeção de mercado do Banco Central, indica Selic de 13,00% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n\n📌 *Agenda do dia*\n- Brasil, 8h30: Contas externas de novembro (Banco Central). Expectativa: déficit de US$ 4,3 bilhões em transações correntes (projeção do calendário do Investing.com).\n- Exterior, 12h: Confiança do consumidor de dezembro, da Universidade de Michigan (EUA). Expectativa: 55,7 pontos (projeção do calendário do Investing.com).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-18T09:20:03.571Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-17T09:19:53.065Z"
+  "atualizado_em": "2026-12-18T09:20:03.571Z"
 }
