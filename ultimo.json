@@ -2,11 +2,11 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-22",
-    "data_br": "22/12/2026",
+    "data": "2026-12-23",
+    "data_br": "23/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "adiamento da reforma tributária, controle de chips nos EUA e inflação americana no radar",
+      "temas": "IPCA-15 de dezembro, restrição a chips nos EUA e reforma tributária adiada",
       "mercado": [
         {
           "rotulo": "Ibovespa",
@@ -17,14 +17,14 @@
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,657",
-          "variacao": "+0,01%",
-          "sinal": 1,
+          "valor": "R$ 5,654",
+          "variacao": "-0,05%",
+          "sinal": -1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 21/12",
-          "valor": "R$ 5,6759",
+          "rotulo": "PTAX de 22/12",
+          "valor": "R$ 5,6635",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
@@ -76,14 +76,18 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "8h, Sondagem do Consumidor de dezembro (FGV)."
+          "texto": "9h, IPCA-15 de dezembro, prévia da inflação oficial (IBGE)."
+        },
+        {
+          "rotulo": "Exterior",
+          "texto": "10h30, EUA: índice de preços PCE e renda e gastos pessoais de novembro (BEA); 10h30, EUA: terceira estimativa do PIB do terceiro trimestre (BEA)."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (22/12): adiamento da reforma tributária, controle de chips nos EUA e inflação americana no radar*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em alta: Dow Jones +0,45%, S&P 500 +0,66% e Nasdaq +0,52%, com a recuperação das ações de tecnologia, que compensou a queda dos semicondutores, em um pregão de baixa liquidez na semana do Natal.\n- O Senado dos EUA aprovou projeto que endurece o controle das exportações de chips de inteligência artificial, tema que volta a pesar na relação entre EUA e China.\n- O índice de inflação PCE de novembro, o preferido pelo Fed, e o PIB americano do terceiro trimestre saem na quarta-feira (23), com o mercado apostando em alta de juros nos EUA em janeiro.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 1,41% na segunda-feira, aos 167.388 pontos, com o avanço da Petrobras e das bolsas no exterior, em um pregão de volume reduzido.\n- O dólar ficou praticamente estável (+0,01%) na segunda-feira, a R$ 5,657. A PTAX de 21/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6759.\n- O ministro Dias Toffoli, do STF, homologou acordo que adia de janeiro para março de 2027 a cobrança da CBS e do IBS, tributos da reforma tributária.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: Sondagem do Consumidor de dezembro (FGV).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-22T09:19:33.989Z"
+    "mensagem": "*Abertura do mercado (23/12): IPCA-15 de dezembro, restrição a chips nos EUA e reforma tributária adiada*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em alta: Dow Jones +0,45%, S&P 500 +0,66% e Nasdaq +0,52%.\n- O Congresso dos EUA concluiu a votação de um projeto que endurece o controle da exportação de chips avançados de inteligência artificial para a China. O texto depende da sanção de Donald Trump, e a China ameaçou retaliar.\n- O petróleo subiu pela quarta sessão seguida na terça-feira, em meio a novos ataques a petroleiros no Estreito de Ormuz, e o Brent fechou acima de US$ 90 por barril.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 1,41% na segunda-feira, aos 167.388 pontos.\n- O dólar ficou praticamente estável (-0,05%) na terça-feira, a R$ 5,654. A PTAX de 22/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6635.\n- O ministro Dias Toffoli, do STF, homologou o acordo que adia para março de 2027 o início da cobrança da CBS e do IBS, da reforma tributária. A decisão ainda será analisada pelo plenário da Corte.\n- O minério de ferro atingiu na Bolsa de Dalian a menor cotação em mais de quatro anos, com estoques elevados nos portos da China, e as ações da Vale recuaram na terça-feira.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil, 9h: IPCA-15 de dezembro, prévia da inflação oficial (IBGE).\n- Exterior, 10h30: EUA: índice de preços PCE e renda e gastos pessoais de novembro (BEA).\n- Exterior, 10h30: EUA: terceira estimativa do PIB do terceiro trimestre (BEA).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-23T09:19:06.966Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-22T09:19:33.989Z"
+  "atualizado_em": "2026-12-23T09:19:06.966Z"
 }
