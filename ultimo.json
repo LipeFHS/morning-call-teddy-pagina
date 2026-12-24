@@ -2,51 +2,51 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-23",
-    "data_br": "23/12/2026",
+    "data": "2026-12-24",
+    "data_br": "24/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "IPCA-15 de dezembro, restrição a chips nos EUA e reforma tributária adiada",
+      "temas": "equipe econômica de Trabuco, prévia da inflação e véspera de Natal sem pregão",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "167.388 pts",
-          "variacao": "+1,41%",
+          "valor": "166.987 pts",
+          "variacao": "+0,63%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,654",
-          "variacao": "-0,05%",
+          "valor": "R$ 5,647",
+          "variacao": "-0,12%",
           "sinal": -1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 22/12",
-          "valor": "R$ 5,6635",
+          "rotulo": "PTAX de 23/12",
+          "valor": "R$ 5,6568",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "49.799,83 pts",
-          "variacao": "+0,45%",
+          "valor": "50.106,46 pts",
+          "variacao": "+0,65%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.349,16 pts",
-          "variacao": "+0,66%",
+          "valor": "7.378,44 pts",
+          "variacao": "+0,82%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "25.017,28 pts",
-          "variacao": "+0,52%",
+          "valor": "25.028,96 pts",
+          "variacao": "+1,14%",
           "sinal": 1,
           "tipo": "bolsa"
         }
@@ -76,18 +76,18 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "9h, IPCA-15 de dezembro, prévia da inflação oficial (IBGE)."
+          "texto": "B3 sem pregão hoje e amanhã, no feriado de Natal; os negócios voltam na segunda-feira (28)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "10h30, EUA: índice de preços PCE e renda e gastos pessoais de novembro (BEA); 10h30, EUA: terceira estimativa do PIB do terceiro trimestre (BEA)."
+          "texto": "Bolsas de Nova York funcionam com fechamento antecipado na véspera de Natal."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (23/12): IPCA-15 de dezembro, restrição a chips nos EUA e reforma tributária adiada*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em alta: Dow Jones +0,45%, S&P 500 +0,66% e Nasdaq +0,52%.\n- O Congresso dos EUA concluiu a votação de um projeto que endurece o controle da exportação de chips avançados de inteligência artificial para a China. O texto depende da sanção de Donald Trump, e a China ameaçou retaliar.\n- O petróleo subiu pela quarta sessão seguida na terça-feira, em meio a novos ataques a petroleiros no Estreito de Ormuz, e o Brent fechou acima de US$ 90 por barril.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 1,41% na segunda-feira, aos 167.388 pontos.\n- O dólar ficou praticamente estável (-0,05%) na terça-feira, a R$ 5,654. A PTAX de 22/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6635.\n- O ministro Dias Toffoli, do STF, homologou o acordo que adia para março de 2027 o início da cobrança da CBS e do IBS, da reforma tributária. A decisão ainda será analisada pelo plenário da Corte.\n- O minério de ferro atingiu na Bolsa de Dalian a menor cotação em mais de quatro anos, com estoques elevados nos portos da China, e as ações da Vale recuaram na terça-feira.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil, 9h: IPCA-15 de dezembro, prévia da inflação oficial (IBGE).\n- Exterior, 10h30: EUA: índice de preços PCE e renda e gastos pessoais de novembro (BEA).\n- Exterior, 10h30: EUA: terceira estimativa do PIB do terceiro trimestre (BEA).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-23T09:19:06.966Z"
+    "mensagem": "*Abertura do mercado (24/12): equipe econômica de Trabuco, prévia da inflação e véspera de Natal sem pregão*\n\n🌍 *Exterior*\n- Na quarta-feira, Wall Street fechou em alta: Dow Jones +0,65%, S&P 500 +0,82% e Nasdaq +1,14%, em meio a a queda do petróleo, depois que Trump disse não ter planos imediatos de ação militar contra o Irã.\n- Nos EUA, o PCE, índice de inflação acompanhado de perto pelo Fed, subiu 0,1% em novembro e 3,8% em 12 meses, segundo o Departamento de Comércio.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,63% na quarta-feira, aos 166.987 pontos, após a confirmação da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, no último pregão antes do Natal.\n- O dólar caiu 0,12% na quarta-feira, a R$ 5,647, após a confirmação da equipe econômica de Luiz Carlos Trabuco, em um pregão de liquidez reduzida pela proximidade do Natal.\n- A PTAX de 23/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6568.\n- Lula aprovou a equipe de Trabuco na Fazenda, que assume em janeiro: Felipe Salto no Tesouro Nacional, Samuel Pessôa na Política Econômica e Laura Carvalho nas Reformas Econômicas.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil: B3 sem pregão hoje e amanhã, no feriado de Natal; os negócios voltam na segunda-feira (28).\n- Exterior: Bolsas de Nova York funcionam com fechamento antecipado na véspera de Natal.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-24T09:19:35.698Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-23T09:19:06.966Z"
+  "atualizado_em": "2026-12-24T09:19:35.698Z"
 }
