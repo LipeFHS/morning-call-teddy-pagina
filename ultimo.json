@@ -2,11 +2,11 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-24",
-    "data_br": "24/12/2026",
+    "data": "2026-12-25",
+    "data_br": "25/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "equipe econômica de Trabuco, prévia da inflação e véspera de Natal sem pregão",
+      "temas": "Natal sem pregão, salário mínimo de 2027 e trégua comercial EUA-China",
       "mercado": [
         {
           "rotulo": "Ibovespa",
@@ -18,35 +18,35 @@
         {
           "rotulo": "Dólar",
           "valor": "R$ 5,647",
-          "variacao": "-0,12%",
-          "sinal": -1,
+          "variacao": "0,00%",
+          "sinal": 0,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 23/12",
-          "valor": "R$ 5,6568",
+          "rotulo": "PTAX de 24/12",
+          "valor": "R$ 5,6779",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "50.106,46 pts",
-          "variacao": "+0,65%",
+          "valor": "50.539,15 pts",
+          "variacao": "+0,86%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.378,44 pts",
-          "variacao": "+0,82%",
+          "valor": "7.430,93 pts",
+          "variacao": "+0,71%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "25.028,96 pts",
-          "variacao": "+1,14%",
+          "valor": "25.187,15 pts",
+          "variacao": "+0,63%",
           "sinal": 1,
           "tipo": "bolsa"
         }
@@ -76,18 +76,22 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "B3 sem pregão hoje e amanhã, no feriado de Natal; os negócios voltam na segunda-feira (28)."
+          "texto": "B3 sem pregão no feriado de Natal; os negócios voltam na segunda-feira (28)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "Bolsas de Nova York funcionam com fechamento antecipado na véspera de Natal."
+          "texto": "Bolsas de Nova York fechadas no feriado de Natal."
+        },
+        {
+          "rotulo": "No radar",
+          "texto": "Agências bancárias sem atendimento presencial no Natal, segundo a Febraban; Pix, aplicativos e internet banking funcionam normalmente."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (24/12): equipe econômica de Trabuco, prévia da inflação e véspera de Natal sem pregão*\n\n🌍 *Exterior*\n- Na quarta-feira, Wall Street fechou em alta: Dow Jones +0,65%, S&P 500 +0,82% e Nasdaq +1,14%, em meio a a queda do petróleo, depois que Trump disse não ter planos imediatos de ação militar contra o Irã.\n- Nos EUA, o PCE, índice de inflação acompanhado de perto pelo Fed, subiu 0,1% em novembro e 3,8% em 12 meses, segundo o Departamento de Comércio.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,63% na quarta-feira, aos 166.987 pontos, após a confirmação da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, no último pregão antes do Natal.\n- O dólar caiu 0,12% na quarta-feira, a R$ 5,647, após a confirmação da equipe econômica de Luiz Carlos Trabuco, em um pregão de liquidez reduzida pela proximidade do Natal.\n- A PTAX de 23/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6568.\n- Lula aprovou a equipe de Trabuco na Fazenda, que assume em janeiro: Felipe Salto no Tesouro Nacional, Samuel Pessôa na Política Econômica e Laura Carvalho nas Reformas Econômicas.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil: B3 sem pregão hoje e amanhã, no feriado de Natal; os negócios voltam na segunda-feira (28).\n- Exterior: Bolsas de Nova York funcionam com fechamento antecipado na véspera de Natal.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-24T09:19:35.698Z"
+    "mensagem": "*Abertura do mercado (25/12): Natal sem pregão, salário mínimo de 2027 e trégua comercial EUA-China*\n\n🌍 *Exterior*\n- Na quinta-feira, Wall Street fechou em alta: Dow Jones +0,86%, S&P 500 +0,71% e Nasdaq +0,63%.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,63% na quarta-feira, aos 166.987 pontos, após a confirmação da equipe econômica do futuro ministro da Fazenda, Luiz Carlos Trabuco, no último pregão antes do Natal.\n- O dólar ficou praticamente estável (0,00%) na quinta-feira, a R$ 5,647. A PTAX de 24/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6779.\n- O salário mínimo de 2027 foi fixado em R$ 1.743 por decreto, com reajuste de 7,5%, e vale a partir de 1º de janeiro. O piso é referência para aposentadorias e pensões do INSS e para o BPC.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (18/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,20%.\n- Em relação à semana anterior, no Focus, a de Selic para o fim de 2027 caiu de 13,00% para 12,75%.\n\n📌 *Agenda do dia*\n- Brasil: B3 sem pregão no feriado de Natal; os negócios voltam na segunda-feira (28).\n- Exterior: Bolsas de Nova York fechadas no feriado de Natal.\n- No radar: Agências bancárias sem atendimento presencial no Natal, segundo a Febraban; Pix, aplicativos e internet banking funcionam normalmente.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-25T09:19:20.772Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-24T09:19:35.698Z"
+  "atualizado_em": "2026-12-25T09:19:20.772Z"
 }
