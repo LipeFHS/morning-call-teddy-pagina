@@ -2,52 +2,52 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-28",
-    "data_br": "28/12/2026",
+    "data": "2026-12-29",
+    "data_br": "29/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "ataque dos EUA a Cuba, equipe de Trabuco na Fazenda e Boletim Focus",
+      "temas": "Cuba rompe relações com os EUA, desemprego de novembro e penúltimo pregão de 2026",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "166.987 pts",
-          "variacao": "+0,63%",
+          "valor": "166.997 pts",
+          "variacao": "+0,01%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,647",
-          "variacao": "-0,12%",
-          "sinal": -1,
+          "valor": "R$ 5,679",
+          "variacao": "+0,57%",
+          "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 24/12",
-          "valor": "R$ 5,6779",
+          "rotulo": "PTAX de 28/12",
+          "valor": "R$ 5,6691",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "50.539,15 pts",
-          "variacao": "+0,86%",
-          "sinal": 1,
+          "valor": "50.481,92 pts",
+          "variacao": "-0,11%",
+          "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.430,93 pts",
-          "variacao": "+0,71%",
-          "sinal": 1,
+          "valor": "7.418,97 pts",
+          "variacao": "-0,16%",
+          "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "25.187,15 pts",
-          "variacao": "+0,63%",
-          "sinal": 1,
+          "valor": "25.090,63 pts",
+          "variacao": "-0,38%",
+          "sinal": -1,
           "tipo": "bolsa"
         }
       ],
@@ -76,18 +76,22 @@
       "agenda": [
         {
           "rotulo": "Brasil",
-          "texto": "8h, Confiança da Indústria de dezembro (FGV); 8h30, estatísticas de crédito bancário de novembro (Banco Central); Relatório Mensal da Dívida Pública de novembro (Tesouro Nacional); divulgação do Boletim Focus pelo Banco Central."
+          "texto": "8h, IGP-M de dezembro (FGV); 9h, taxa de desemprego de novembro, da PNAD Contínua (IBGE)."
         },
         {
           "rotulo": "Exterior",
-          "texto": "15h, EUA: leilões de títulos do Tesouro americano de 2 e 5 anos."
+          "texto": "11h, EUA: índices de preços de imóveis residenciais de outubro; 12h30, EUA: atividade do setor de serviços de dezembro (Fed de Dallas)."
+        },
+        {
+          "rotulo": "No radar",
+          "texto": "resultado primário do Governo Central de novembro (Tesouro Nacional)."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (28/12): ataque dos EUA a Cuba, equipe de Trabuco na Fazenda e Boletim Focus*\n\n🌍 *Exterior*\n- Na quinta-feira, Wall Street fechou em alta: Dow Jones +0,86%, S&P 500 +0,71% e Nasdaq +0,63%.\n- Os EUA fizeram na madrugada desta segunda-feira um ataque a instalações militares no Porto de Havana, em Cuba, segundo o presidente Donald Trump e o secretário de Defesa americano. As bolsas da Ásia recuaram.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,63% na quarta-feira, aos 166.987 pontos, após o anúncio de nomes da equipe econômica de Luiz Carlos Trabuco, futuro ministro da Fazenda, no último pregão antes do Natal.\n- O dólar caiu 0,12% na quarta-feira, a R$ 5,647. A PTAX de 24/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6779.\n- Na quarta-feira (23), Luiz Carlos Trabuco, futuro ministro da Fazenda, confirmou Felipe Salto no Tesouro Nacional, Samuel Pessôa na Política Econômica e Laura Carvalho nas Reformas Econômicas.\n- Na terça-feira, saem o IGP-M de dezembro, pela FGV, e a taxa de desemprego de novembro, pelo IBGE.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: Confiança da Indústria de dezembro (FGV).\n- Brasil, 8h30: estatísticas de crédito bancário de novembro (Banco Central).\n- Brasil: Relatório Mensal da Dívida Pública de novembro (Tesouro Nacional).\n- Brasil: divulgação do Boletim Focus pelo Banco Central.\n- Exterior, 15h: EUA: leilões de títulos do Tesouro americano de 2 e 5 anos.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-28T13:31:18.042Z"
+    "mensagem": "*Abertura do mercado (29/12): Cuba rompe relações com os EUA, desemprego de novembro e penúltimo pregão de 2026*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em queda: Dow Jones -0,11%, S&P 500 -0,16% e Nasdaq -0,38%, com a tensão após o ataque dos EUA a Cuba e as novas restrições americanas à exportação de chips para a China.\n- Cuba anunciou o rompimento das relações diplomáticas com os EUA depois do ataque americano a Havana. Trump disse que pode haver novas ações se o governo cubano retaliar.\n\n🇧🇷 *Brasil*\n- O Ibovespa ficou praticamente estável (+0,01%) na segunda-feira, aos 166.997 pontos.\n- O dólar subiu 0,57% na segunda-feira, a R$ 5,679, com a busca global por ativos mais seguros após o ataque dos EUA a Cuba, em um pregão de liquidez reduzida.\n- A PTAX de 28/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6691.\n- A B3 tem nesta terça e na quarta-feira (30) os últimos pregões de 2026. Não haverá negociação em 31/12 nem em 1º/1, e a bolsa volta a operar em 4 de janeiro, segundo calendário divulgado pela B3 em 2/12.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: IGP-M de dezembro (FGV).\n- Brasil, 9h: taxa de desemprego de novembro, da PNAD Contínua (IBGE).\n- Exterior, 11h: EUA: índices de preços de imóveis residenciais de outubro.\n- Exterior, 12h30: EUA: atividade do setor de serviços de dezembro (Fed de Dallas).\n- No radar: resultado primário do Governo Central de novembro (Tesouro Nacional).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-29T09:20:04.908Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-28T13:31:18.042Z"
+  "atualizado_em": "2026-12-29T09:20:04.908Z"
 }
