@@ -2,51 +2,51 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-29",
-    "data_br": "29/12/2026",
+    "data": "2026-12-30",
+    "data_br": "30/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "Cuba rompe relações com os EUA, desemprego de novembro e penúltimo pregão de 2026",
+      "temas": "ata do Fed, Caged de novembro e novo comando do Banco do Brasil",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "166.997 pts",
-          "variacao": "+0,01%",
+          "valor": "168.225 pts",
+          "variacao": "+0,74%",
           "sinal": 1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,679",
-          "variacao": "+0,57%",
-          "sinal": 1,
+          "valor": "R$ 5,675",
+          "variacao": "-0,08%",
+          "sinal": -1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 28/12",
-          "valor": "R$ 5,6691",
+          "rotulo": "PTAX de 29/12",
+          "valor": "R$ 5,6797",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "50.481,92 pts",
-          "variacao": "-0,11%",
+          "valor": "50.455,94 pts",
+          "variacao": "-0,05%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.418,97 pts",
-          "variacao": "-0,16%",
+          "valor": "7.393,40 pts",
+          "variacao": "-0,34%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "25.090,63 pts",
-          "variacao": "-0,38%",
+          "valor": "24.936,33 pts",
+          "variacao": "-0,61%",
           "sinal": -1,
           "tipo": "bolsa"
         }
@@ -75,23 +75,15 @@
       ],
       "agenda": [
         {
-          "rotulo": "Brasil",
-          "texto": "8h, IGP-M de dezembro (FGV); 9h, taxa de desemprego de novembro, da PNAD Contínua (IBGE)."
-        },
-        {
           "rotulo": "Exterior",
-          "texto": "11h, EUA: índices de preços de imóveis residenciais de outubro; 12h30, EUA: atividade do setor de serviços de dezembro (Fed de Dallas)."
-        },
-        {
-          "rotulo": "No radar",
-          "texto": "resultado primário do Governo Central de novembro (Tesouro Nacional)."
+          "texto": "16h, EUA: ata da reunião de dezembro do Fed."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (29/12): Cuba rompe relações com os EUA, desemprego de novembro e penúltimo pregão de 2026*\n\n🌍 *Exterior*\n- Na segunda-feira, Wall Street fechou em queda: Dow Jones -0,11%, S&P 500 -0,16% e Nasdaq -0,38%, com a tensão após o ataque dos EUA a Cuba e as novas restrições americanas à exportação de chips para a China.\n- Cuba anunciou o rompimento das relações diplomáticas com os EUA depois do ataque americano a Havana. Trump disse que pode haver novas ações se o governo cubano retaliar.\n\n🇧🇷 *Brasil*\n- O Ibovespa ficou praticamente estável (+0,01%) na segunda-feira, aos 166.997 pontos.\n- O dólar subiu 0,57% na segunda-feira, a R$ 5,679, com a busca global por ativos mais seguros após o ataque dos EUA a Cuba, em um pregão de liquidez reduzida.\n- A PTAX de 28/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6691.\n- A B3 tem nesta terça e na quarta-feira (30) os últimos pregões de 2026. Não haverá negociação em 31/12 nem em 1º/1, e a bolsa volta a operar em 4 de janeiro, segundo calendário divulgado pela B3 em 2/12.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Brasil, 8h: IGP-M de dezembro (FGV).\n- Brasil, 9h: taxa de desemprego de novembro, da PNAD Contínua (IBGE).\n- Exterior, 11h: EUA: índices de preços de imóveis residenciais de outubro.\n- Exterior, 12h30: EUA: atividade do setor de serviços de dezembro (Fed de Dallas).\n- No radar: resultado primário do Governo Central de novembro (Tesouro Nacional).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-29T09:20:04.908Z"
+    "mensagem": "*Abertura do mercado (30/12): ata do Fed, Caged de novembro e novo comando do Banco do Brasil*\n\n🌍 *Exterior*\n- Na terça-feira, Wall Street fechou em queda: Dow Jones -0,05%, S&P 500 -0,34% e Nasdaq -0,61%, com a alta dos rendimentos dos Treasuries e a pressão sobre as ações de tecnologia.\n- Os futuros de Nova York operam estáveis nesta manhã, à espera da ata da reunião de dezembro do Fed, que pode trazer sinais sobre os juros americanos em 2027.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,74% na terça-feira, aos 168.225 pontos, com o avanço das ações da Petrobras e do Banco do Brasil, em um pregão de volume reduzido.\n- O dólar ficou praticamente estável (-0,08%) na terça-feira, a R$ 5,675. A PTAX de 29/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6797.\n- A taxa de desemprego caiu para 5,0% no trimestre encerrado em novembro, a menor da série da PNAD Contínua, iniciada em 2012, segundo o IBGE.\n- O Banco do Brasil confirmou a indicação de Rossano Maranhão para a presidência, no lugar de Tarciana Medeiros. A nomeação ainda passa pelos órgãos de governança do banco.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Exterior, 16h: EUA: ata da reunião de dezembro do Fed.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-30T09:19:26.417Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-29T09:20:04.908Z"
+  "atualizado_em": "2026-12-30T09:19:26.417Z"
 }
