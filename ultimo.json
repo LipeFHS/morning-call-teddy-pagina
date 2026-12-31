@@ -2,51 +2,51 @@
   "versao": 3,
   "abertura": {
     "modo": "abertura",
-    "data": "2026-12-30",
-    "data_br": "30/12/2026",
+    "data": "2026-12-31",
+    "data_br": "31/12/2026",
     "rodape": "Fontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
     "painel": {
-      "temas": "ata do Fed, Caged de novembro e novo comando do Banco do Brasil",
+      "temas": "juros americanos em 2027, Caged negativo em novembro e B3 fechada no Ano Novo",
       "mercado": [
         {
           "rotulo": "Ibovespa",
-          "valor": "168.225 pts",
-          "variacao": "+0,74%",
-          "sinal": 1,
+          "valor": "168.104 pts",
+          "variacao": "-0,07%",
+          "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Dólar",
-          "valor": "R$ 5,675",
-          "variacao": "-0,08%",
-          "sinal": -1,
+          "valor": "R$ 5,725",
+          "variacao": "+0,88%",
+          "sinal": 1,
           "tipo": "cambio"
         },
         {
-          "rotulo": "PTAX de 29/12",
-          "valor": "R$ 5,6797",
+          "rotulo": "PTAX de 30/12",
+          "valor": "R$ 5,6768",
           "variacao": null,
           "sinal": 0,
           "tipo": "referencia"
         },
         {
           "rotulo": "Dow Jones",
-          "valor": "50.455,94 pts",
-          "variacao": "-0,05%",
+          "valor": "49.962,51 pts",
+          "variacao": "-0,98%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "S&P 500",
-          "valor": "7.393,40 pts",
-          "variacao": "-0,34%",
+          "valor": "7.331,44 pts",
+          "variacao": "-0,84%",
           "sinal": -1,
           "tipo": "bolsa"
         },
         {
           "rotulo": "Nasdaq",
-          "valor": "24.936,33 pts",
-          "variacao": "-0,61%",
+          "valor": "24.729,82 pts",
+          "variacao": "-0,83%",
           "sinal": -1,
           "tipo": "bolsa"
         }
@@ -75,15 +75,15 @@
       ],
       "agenda": [
         {
-          "rotulo": "Exterior",
-          "texto": "16h, EUA: ata da reunião de dezembro do Fed."
+          "rotulo": "Brasil",
+          "texto": "B3 sem pregão hoje e amanhã (feriados de fim de ano); as negociações voltam na segunda-feira (4)."
         }
       ],
       "rascunho": false
     },
-    "mensagem": "*Abertura do mercado (30/12): ata do Fed, Caged de novembro e novo comando do Banco do Brasil*\n\n🌍 *Exterior*\n- Na terça-feira, Wall Street fechou em queda: Dow Jones -0,05%, S&P 500 -0,34% e Nasdaq -0,61%, com a alta dos rendimentos dos Treasuries e a pressão sobre as ações de tecnologia.\n- Os futuros de Nova York operam estáveis nesta manhã, à espera da ata da reunião de dezembro do Fed, que pode trazer sinais sobre os juros americanos em 2027.\n\n🇧🇷 *Brasil*\n- O Ibovespa subiu 0,74% na terça-feira, aos 168.225 pontos, com o avanço das ações da Petrobras e do Banco do Brasil, em um pregão de volume reduzido.\n- O dólar ficou praticamente estável (-0,08%) na terça-feira, a R$ 5,675. A PTAX de 29/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6797.\n- A taxa de desemprego caiu para 5,0% no trimestre encerrado em novembro, a menor da série da PNAD Contínua, iniciada em 2012, segundo o IBGE.\n- O Banco do Brasil confirmou a indicação de Rossano Maranhão para a presidência, no lugar de Tarciana Medeiros. A nomeação ainda passa pelos órgãos de governança do banco.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Exterior, 16h: EUA: ata da reunião de dezembro do Fed.\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
-    "publicado_em": "2026-12-30T09:19:26.417Z"
+    "mensagem": "*Abertura do mercado (31/12): juros americanos em 2027, Caged negativo em novembro e B3 fechada no Ano Novo*\n\n🌍 *Exterior*\n- Na quarta-feira, Wall Street fechou em queda: Dow Jones -0,98%, S&P 500 -0,84% e Nasdaq -0,83%, após a ata do Fed reforçar a perspectiva de novas altas de juros em 2027, em meio a dúvidas sobre o setor de inteligência artificial.\n- A ata da reunião de dezembro do Fed mostrou que a maioria dos dirigentes vê necessidade de continuar subindo os juros americanos em 2027, e parte deles defendeu altas maiores se a inflação não ceder.\n\n🇧🇷 *Brasil*\n- O Ibovespa ficou praticamente estável (-0,07%) na quarta-feira, aos 168.104 pontos.\n- O dólar subiu 0,88% na quarta-feira, a R$ 5,725, com a moeda americana firme no exterior e a disputa pela formação da PTAX de fim de mês, em um pregão de baixa liquidez.\n- A PTAX de 30/12, taxa de câmbio de referência do Banco Central, ficou em R$ 5,6768.\n- O país fechou 12.751 vagas formais em novembro, segundo o Novo Caged, contra a expectativa de abertura de 20 mil postos em pesquisa da Reuters. Foi o primeiro saldo negativo para novembro na série iniciada em 2020.\n\n💳 *Juros e crédito*\n- A Selic meta está em 13,75% ao ano. O Boletim Focus (24/12), projeção de mercado do Banco Central, indica Selic de 12,75% ao fim de 2027, o que tende a aliviar o custo do crédito ao longo do tempo.\n- O IPCA de novembro foi de +0,36%, com 4,82% em 12 meses, acima do teto da meta de inflação (4,5%). Para 2026, o Focus projeta IPCA de 5,21%.\n\n📌 *Agenda do dia*\n- Brasil: B3 sem pregão hoje e amanhã (feriados de fim de ano); as negociações voltam na segunda-feira (4).\n\nFontes: Banco Central do Brasil, Yahoo Finance e imprensa especializada. Conteúdo informativo, não é recomendação de investimento.",
+    "publicado_em": "2026-12-31T09:20:01.969Z"
   },
   "fechamento": null,
-  "atualizado_em": "2026-12-30T09:19:26.417Z"
+  "atualizado_em": "2026-12-31T09:20:01.969Z"
 }
